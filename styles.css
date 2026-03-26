@@ -1,8 +1,16 @@
 body {
     text-align: center;
     font-family: Arial;
-    background-color: lightgreen;}
+    background-color: lightyellow;
+}
 
 h1 {
-    color: darkblue;
+    color: purple;
+}
+
+button {
+    padding: 10px;
+    background-color: orange;
+    border: none;
+    cursor: pointer;
 }
